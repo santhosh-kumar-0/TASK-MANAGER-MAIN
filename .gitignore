@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local application data
+users.json
+attachments/
+profile_photos/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
